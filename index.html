@@ -38,6 +38,7 @@ p{margin:0}a{color:inherit}button{font:inherit;cursor:pointer}
 .hero h1{font-size:clamp(46px,9vw,96px);margin-top:clamp(18px,4vh,40px)}
 .hero .sub{font-size:clamp(21px,3vw,28px);font-weight:500;margin-top:6px}
 .hero .how{max-width:35em;margin:14px auto 22px;font-size:18px;text-wrap:pretty}
+.hero .priv{margin-top:12px;text-wrap:balance;font-weight:500}
 
 /* calendar */
 .cal{background:var(--deep);color:#fff;padding:clamp(28px,5vw,60px) 0}
@@ -143,7 +144,8 @@ textarea{display:block;width:100%;min-height:92px;padding:12px 14px;border:1.5px
 <div class="wrap"><p class="brand"><svg aria-hidden="true"><use href="#logo"/></svg>Seekers Christian Fellowship</p>
 <h1>Know Your God</h1><p class="sub">30 days with God</p>
 <p class="how">Read the scripture slowly, preferably twice. Reflect on what it teaches you about God. Write in your journal how it applies to your life, and then close with a short prayer.</p>
-<a class="btn" id="go" href="#day-1">Open day 1</a></div>
+<a class="btn" id="go" href="#day-1">Open day 1</a>
+<p class="priv">Your notes are private and stay only on this device.</p></div>
 </header>
 <section class="cal" id="january"><div class="wrap cols"><div>
 <div class="top"><h2>January 2027</h2><p id="count" aria-live="polite"></p></div>
@@ -157,7 +159,7 @@ textarea{display:block;width:100%;min-height:92px;padding:12px 14px;border:1.5px
 <li>And if you miss a day, don’t give up or feel discouraged. Simply pick up where you left off and continue the next day.</li></ul>
 <strong>Remember: The goal is not simply to read more of God’s Word, but to know God more deeply and become more like Christ each day.</strong></div></section>
 <footer><div class="wrap"><div class="brand" style="--arm:#fff;--dot:#6cc6da"><svg aria-hidden="true"><use href="#logo"/></svg><div>Seekers Christian Fellowship<br><a href="https://www.scfellowship.org">www.scfellowship.org</a></div></div>
-<div class="mine"><p>Your notes stay in this browser on this device. Clearing your browser data removes them, so keep a copy.</p><button class="plain" id="copy" type="button">Copy all my notes</button> <span id="copied" aria-live="polite"></span><textarea id="copybox" aria-label="All my notes" readonly hidden></textarea></div></div>
+<div class="mine"><p>Clearing your browsing history and data can remove your notes, so keep a copy.</p><button class="plain" id="copy" type="button">Copy all my notes</button> <span id="copied" aria-live="polite"></span><textarea id="copybox" aria-label="All my notes" readonly hidden></textarea></div></div>
 </footer>
 </main>
 
